@@ -63,30 +63,30 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 * As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 * See all the Liked Articles of who you follow
 * As a logged-in user, I want to see all the articles that users that I follow have liked on Medium as a list, so that I can see what content other users are enjoying.
-* Create an Article
-* * As a logged-in user, I want to create an article.
-* Edit an Article
-* * As a logged-in user, I want to edit an article.
-* Delete an Article
-* * As a logged-in user, I want to delete an article.
-* Create a Like
+## Create an Article
+*  As a logged-in user, I want to create an article.
+##  Edit an Article
+*  As a logged-in user, I want to edit an article.
+##  Delete an Article
+*  As a logged-in user, I want to delete an article.
+## Create a Like
 * As a logged-in user, I want to create a like for a user’s article, so that I can tell others I enjoyed the article.
-* Delete a Like
-* * As a logged-in user, I want to be able to delete my own like, so that I can retract my thoughts from the rest of the users so none of the users in Medium can see it anymore, including myself.
-* Like an Article
-* * As a logged-in user, I want to be able to like an article, so that I can convey my appreciation for it.
-* Unlike an Article
-* * As a logged-in user, I want to be able to unlike an article, so that I can retract my appreciation for it. 
-* See number of likes for an Article
-* * As a logged-in user, I want to be able to see the number of likes for a single article, so that I can see how many other users liked this article.
-* User Profile Page
-* * As a logged-in user, I want to be able to see the latest articles for the users that I’m following.
-* Follow a User
-* * As a logged-in user, I want to be able to follow another user.
+##  Delete a Like
+*  As a logged-in user, I want to be able to delete my own like, so that I can retract my thoughts from the rest of the users so none of the users in Medium can see it anymore, including myself.
+##  Like an Article
+*  As a logged-in user, I want to be able to like an article, so that I can convey my appreciation for it.
+##  Unlike an Article
+* As a logged-in user, I want to be able to unlike an article, so that I can retract my appreciation for it. 
+##  See number of likes for an Article
+*  As a logged-in user, I want to be able to see the number of likes for a single article, so that I can see how many other users liked this article.
+##  User Profile Page
+*  As a logged-in user, I want to be able to see the latest articles for the users that I’m following.
+##  Follow a User
+* As a logged-in user, I want to be able to follow another user.
 
-* Unfollow a User
-* * As a logged-in user, I want to be able to unfollow users, so that I can stop seeing their content. 
-* Create a Comment
-* * As a logged-in user, I want to create a comment for a user’s article.
-* Delete a Comment
-* * As a logged-in user, I want to be able to delete my own comment, so that I can retract my thoughts from the rest of the users so none of the users in Medium can see it anymore, including myself.
+## Unfollow a User
+* As a logged-in user, I want to be able to unfollow users, so that I can stop seeing their content. 
+##  Create a Comment
+* As a logged-in user, I want to create a comment for a user’s article.
+## Delete a Comment
+* As a logged-in user, I want to be able to delete my own comment, so that I can retract my thoughts from the rest of the users so none of the users in Medium can see it anymore, including myself.
