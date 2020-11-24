@@ -77,7 +77,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ###  See number of likes for an Article
 *  As a logged-in user, I want to be able to see the number of likes for a single article, so that I can see how many other users liked this article.
 
-##Likes
+## Likes
 ### Create a Like
 * As a logged-in user, I want to create a like for a user’s article, so that I can tell others I enjoyed the article.
 ###  Delete a Like
