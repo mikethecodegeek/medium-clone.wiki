@@ -22,7 +22,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 *  	When I'm on the /login route
 * 	Then there will be a login form with an email and password field and a "Login" button to submit the form.
    2.	When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-*   	Then at the top of the form, I will see a red message Invalid Login :( please try again.
+*	Then at the top of the form, I will see a red message Invalid Login :( please try again.
  3.	When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
 *  	Then at the top of the form, I will see a red message Invalid Login :( please try again.
  4.	When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
