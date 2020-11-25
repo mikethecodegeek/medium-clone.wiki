@@ -1,1 +1,1 @@
-#Welcome to the Medium Clone Home Page
+**Welcome to the Medium Clone Home Page**
