@@ -5,4 +5,4 @@
 
 ## **[User Stories](https://github.com/mikethecodegeek/medium-clone/wiki/User-Stories)**
 
-## **[Database Schema](https://github.com/mikethecodegeek/medium-clone/wiki/Database-Schema)**
+## **[Database Schema](https://drawsql.app/elephants/diagrams/emerald-elephants)**
