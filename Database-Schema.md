@@ -1,1 +1,1 @@
-![database](https://drawsql.app/elephants/diagrams/emerald-elephants)
+``[Database](https://drawsql.app/elephants/diagrams/emerald-elephants)``
