@@ -8,8 +8,7 @@ Authentication required to access
 
 Navigation bar, list of articles, article creation form, article edit form, article delete button, article like/unlike button, article comment sectio
 
-
-# API Routes Used
+## API Routes Used
 * GET /api/articles
 * POST /api/articles
 * POST /api/articles/:id/likes
@@ -18,3 +17,9 @@ Navigation bar, list of articles, article creation form, article edit form, arti
 * DELETE /api/articles/:id/comments
 * PUT /api/articles/:id
 * DELETE /api/articles/:id
+
+# `/articles/:id`
+
+Authentication required to access
+
+Navigation bar, details for specified chirp, chirp edit form, chirp delete button, chirp like/unlike button
