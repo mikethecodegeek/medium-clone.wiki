@@ -7,4 +7,4 @@
 
 ## **[Database Schema](https://drawsql.app/elephants/diagrams/podium)**
 
-## **[Front End Routes](https://github.com/mikethecodegeek/medium-clone/wiki/Frontend-Routes)**
+## **[Frontend Routes](https://github.com/mikethecodegeek/medium-clone/wiki/Frontend-Routes)**
