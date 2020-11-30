@@ -3,14 +3,14 @@
 Log in Page
 
 ## API Routes Used
-* POST /api/session
+* `POST /api/session`
 
 # `/signup`
 
 Sign Up page
 
 ## API Routes Used
-* POST /api/users
+* `POST /api/users`
 
 # `/home`
 
