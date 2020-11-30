@@ -16,7 +16,7 @@ Sign Up page
 
 Authentication required to access
 
-Navigation bar, list of articles, article creation form, article edit form, article delete button, article like/unlike button, article comment sectio
+Navigation bar, list of articles, article creation form, article edit form, article delete button, article like/unlike button, article comment section
 
 ## API Routes Used
 * `GET /api/articles`
