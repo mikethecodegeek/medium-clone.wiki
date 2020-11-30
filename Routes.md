@@ -4,8 +4,11 @@
 
 # `/home`
 
-# Users
-  - /users/:id
+# API Routes Used
+* GET /api/articles
+* POST /api/aritcles
+
+
 
 
 # Articles
