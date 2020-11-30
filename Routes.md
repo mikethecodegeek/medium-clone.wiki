@@ -1,14 +1,13 @@
-# Home
-> / 
-## Login
-  - /login
+# `/login`
 
-  - /signup
+# `/signup`
 
-## Users
+# `/home`
+
+# Users
   - /users/:id
 
 
-## Articles
+# Articles
 
 
