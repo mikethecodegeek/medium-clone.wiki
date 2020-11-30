@@ -1,5 +1,10 @@
 # `/login`
 
+Log in Page
+
+## API Routes Used
+* POST /api/session
+
 # `/signup`
 
 Sign Up page
