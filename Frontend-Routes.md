@@ -43,3 +43,12 @@ Navigation bar, details for specified article, article edit form, article delete
 * `DELETE /api/articles/:id/comments`
 * `PUT /api/articles/:id`
 * `DELETE /api/articles/:id`
+
+
+# `/users/:id`
+
+Authentication required to access
+
+Navigation bar, details for specific user, article edit form, article delete button, article like/unlike button, article comment section
+## API Routes Used
+* `GET /api//users/:id`
