@@ -27,4 +27,4 @@ Navigation bar, list of articles, article creation form, article edit form, arti
 
 Authentication required to access
 
-Navigation bar, details for specified chirp, chirp edit form, chirp delete button, chirp like/unlike button
+Navigation bar, details for specified article, article edit form, article delete button, article like/unlike button, article comment section
