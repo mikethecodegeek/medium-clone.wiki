@@ -6,11 +6,8 @@
 
 # API Routes Used
 * GET /api/articles
-* POST /api/aritcles
-
-
-
-
-# Articles
-
-
+* POST /api/articles
+* POST /api/articles/:id/likes
+* DELETE /api/articles/:id/likes
+* POST /api/articles/:id/comments
+* DELETE /api/articles/:id/comments
