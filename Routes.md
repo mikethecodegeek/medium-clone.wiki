@@ -2,6 +2,11 @@
 
 # `/signup`
 
+Sign Up page
+
+## API Routes Used
+* POST /api/users
+
 # `/home`
 
 Authentication required to access
