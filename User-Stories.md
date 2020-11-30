@@ -34,7 +34,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
   * 	When I try to navigate to the homepage at the / route
     **	Then I will be redirected to the /login route
 ## Signup
-As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Medium.
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Podium.
 ## Questions
 *  	Will the user enter a username and an email address to signup?
 *	Will we confirm their password during signup?
@@ -55,13 +55,13 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
     *	When I refresh the homepage at the / route
       * 	Then I will still be logged in
 ## Demo User
-*  As a first-time user who just wants to demo Medium, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Medium without having to go through the trouble of creating a new account.
+*  As a first-time user who just wants to demo Podium, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Podium without having to go through the trouble of creating a new account.
 ## Login
 
 
 * As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 * See all the Liked Articles of who you follow
-* As a logged-in user, I want to see all the articles that users that I follow have liked on Medium as a list, so I can see what content other users are enjoying.
+* As a logged-in user, I want to see all the articles that users that I follow have liked on Podium as a list, so I can see what content other users are enjoying.
 ## Articles
 ### Create an Article
 *  As a logged-in user, I want to create an article.
@@ -96,4 +96,4 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ###  Edit a Comment
 * As a logged-in user, I want to create a comment for a user’s article.
 ### Delete a Comment
-* As a logged-in user, I want to be able to delete my own comment, so that I can retract my thoughts from the rest of the users so none of the users in Medium can see it anymore, including myself.
+* As a logged-in user, I want to be able to delete my own comment, so that I can retract my thoughts from the rest of the users so none of the users in Podium can see it anymore, including myself.
