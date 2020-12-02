@@ -20,7 +20,7 @@
 * render `index.pug`
 * template variables needed: user, articles (array of articles from followed users)
 
-# `GET /articles`
+# `POST /articles`
 * create new article
 * redirect to `articles/articleId` (where articleId = newly created post)
 
