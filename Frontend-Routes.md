@@ -1,25 +1,31 @@
 # `GET /users/new`
-* Renders `signup.pug`
-* form action: `/users/new`
-* form method `POST'
+* render `signup.pug`
+* form method and action: `POST /users/new`
 
 # `POST /users/new`
-* creates a new user
-* logs user in
-* redirects to `/`
+* create new user
+* log user in
+* redirect to `/`
 
 
 # `GET /login`
-* Renders `login.pug`
-* form action `/login`
-* form method `POST'
+* render `login.pug`
+* form method and action `POST /login`
 
 # `POST /login`
-* logs user in
-* redirects to `/`
+* log user in
+* redirect to `/`
 
 # `GET /`
-* Renders `index.pug`
+* render `index.pug`
 * **template variables needed: user, articles (array of articles from followed users)**
+
+# `GET /articles`
+* create new article
+* redirect to `articles/articleId` (where articleId = newly created post)
+
+# `GET /articles/:id`
+* render `article.pug`
+* **template variables needed: article (including comments)**
 
 
