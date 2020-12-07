@@ -1,4 +1,5 @@
-# **Welcome to the Medium Clone Home Page**
+# **Welcome to the Poedium Home Page**
+
 
 
 ## **[MVP](https://github.com/mikethecodegeek/medium-clone/wiki/MVP)**
